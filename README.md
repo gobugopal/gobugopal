@@ -2,7 +2,7 @@
 
 **Product Designer & UX Researcher** with 9+ years of experience in crafting innovative and delightful user experiences across SaaS, mobile, and web platforms.
 
-- 🔭 Currently: Independent UX Consultant (since Aug 2023)
+- 🔭 Currently: Conractual Product Consultant with Ai Augmented Flows
 - 💼 Previously:
   - Bristlecone (Jun 2018–2023): Supply Chain SaaS UX, prototyping, research
   - Medetech Infotech (Jan 2017–Jun 2018): Clinician experience in healthcare apps
@@ -57,7 +57,7 @@
 
 ## 🌐 Let’s Connect
 
-- 🔗 [Portfolio](https://gobugopal.com)  
+- 🔗 [Portfolio](https://gobugopal.wordpress.com)  
 - 🔗 [Behance](https://www.behance.net/gobugopal) :contentReference[oaicite:9]{index=9}  
 - ✉️ gobu@ymail.com
 
