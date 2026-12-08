@@ -1,84 +1,35 @@
-# 👋 Hi, I’m Gobu Gopal (gobugopal)
+# Hi, I'm Gobu Gopal
 
-**Product Designer & UX Researcher** with 9+ years of experience in crafting innovative and delightful user experiences across SaaS, mobile, and web platforms.
+**AI Product Engineer & Builder** · LLM applications · AI agents · Claude API
+Bangalore, India · 10+ years in enterprise SaaS product & UX · 3+ years shipping production AI
 
-- 🔭 Currently: Conractual Product Consultant with Ai Augmented Flows
-- 💼 Previously:
-  - Bristlecone (Jun 2018–2023): Supply Chain SaaS UX, prototyping, research
-  - Medetech Infotech (Jan 2017–Jun 2018): Clinician experience in healthcare apps
-  - Attune Technologies (Jul 2015–Dec 2016): Android/iOS & responsive web UX in Agile
-  - Freelance & family business (since 2008)
+I design and build AI products end to end, using AI-assisted development and no-code/low-code tools. I own the product design, architecture decisions, prompts, guardrails, testing and release.
 
----
+## What I've built
 
-## 🛠️ Core Skills & Tools
+| Product | What it is |
+|---|---|
+| [**Astro Guru+**](https://play.google.com/store/apps/details?id=com.astroguruplus.official) | Bilingual (Tamil/English) AI consultation app on Google Play, with a Claude tool-calling agent, a deterministic + LLM hybrid design, credits billing and an expert marketplace |
+| **PoojasGuru+** | Tamil-English devotional app with a 471-temple dataset, a rule-governed Claude guide and a Panditji booking flow |
 
-- **UX / UI / Interaction Design**
-- **User Research**: Interviews, surveys, usability testing
-- **Design Thinking & Accessibility (WCAG)**
-- **Wireframing & Prototyping**: Figma, Axure RP, Balsamiq, Adobe XD
-- **Tools**: Miro, Hotjar, UserTesting, Adobe CC
-- **Soft Skills**: Competitive analysis, team collaboration, problem-solving
+Read the full write-up: [**AI Products Case Study**](https://github.com/gobug470/ai-products-case-study)
 
----
+## What I focus on
 
-## 🎯 Featured Projects
+- Agent and conversation design with Claude tool-calling
+- Reducing hallucination with deterministic + LLM hybrid design
+- LLM cost control: model choice, token caps, prompt caching
+- Responsible-AI guardrails: misuse, guarantees, sensitive content
+- Accessible, bilingual product UX (WCAG)
 
-### 1. **Patient App** (Apollo / Westminster)  
-- Role: UX research and high-fidelity prototype in Figma for patient booking, bills, reports. :contentReference[oaicite:1]{index=1}
+## Tools I work with
 
-### 2. **Tenant & Role Management** (Corning Inc)  
-- Role: SaaS supply-chain web module prototyping (Axure RP) for platform engineering users. :contentReference[oaicite:2]{index=2}
+Claude API · Prompt engineering · Firebase · Flutter (built with AI-assisted tools) · Figma · Google Play Console
 
-### 3. **Document Digitizer** (Sealink / AWS)  
-- Role: Designed data-extraction workflow and functional prototype using Axure. :contentReference[oaicite:3]{index=3}
+## Open to
 
-### 4. **Amazon‑Flexport Logistics**  
-- Role: UX lead on container tracking interface (Axure prototype) for buyers & sellers. :contentReference[oaicite:4]{index=4}
+AI Product, AI Product Design and AI Solutions / Pre-Sales roles.
 
-### 5. **Crypto‑Currency India App**  
-- Role: Conceptual Figma prototype for crypto trading experience in India. :contentReference[oaicite:5]{index=5}
+## Find me
 
-### 6. **LearnBox e‑Learning Platform**  
-- Role: Full case study: research (interviews, competitive analysis), wireframes, persona, information architecture. :contentReference[oaicite:6]{index=6}
-
-### 7. **AI‑Powered Parking App "ParkMe"**  
-- Role: Complete UX case study using interviews, journey mapping, prototypes (Figma) for smart parking solutions. :contentReference[oaicite:7]{index=7}
-
----
-
-## 📄 Education & Certifications
-
-- 🎓 **MCA**, Bharathiyar University, Coimbatore (2008)  
-- 🎓 **B.Sc. Computer Science**, Bharathiyar University (2004)  
-- Certified in UX Design, User Research, Mobile/Web App Design, Prototyping & Wireframing :contentReference[oaicite:8]{index=8}
-
----
-
-## 🌐 Let’s Connect
-
-- 🔗 [Portfolio](https://gobugopal.wordpress.com)  
-- 🔗 [Behance](https://www.behance.net/gobugopal) :contentReference[oaicite:9]{index=9}  
-- ✉️ gobu@ymail.com
-
----
-
-### ⭐ Highlights
-
-| Strengths              | Details |
-|------------------------|---------|
-| **Holistic UX**        | From deep user research to high-fidelity prototyping & usability testing |
-| **Multi-domain**       | SaaS, healthcare, supply chain, fintech, e-learning, smart mobility |
-| **Strong process**     | Empathy mapping, wireframes, information architecture, interaction guidelines |
-| **Team fit**           | Collaborative in Agile setups, skilled in remote and team workshops |
-
----
-
-## 📌 Pinned Projects
-
-- **Patient App Figma Prototype** – deep dive into patient workflows  
-- **LearnBox Case Study** – full-stack UX from research to UI  
-- **ParkMe Smart Parking** – AI integration & journey-driven UX  
-
----
-
+[LinkedIn](https://linkedin.com/in/gobugopal) · [Behance](https://www.behance.net/gobug) · [Figma portfolio](https://tinyurl.com/gobu-Profile)
